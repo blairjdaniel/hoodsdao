@@ -27,7 +27,7 @@ nav a:not(.nav-shop):hover, .text-link:hover, footer a:hover { color: var(--pink
 .nav-shop:hover { background: white; color: var(--ink); }
 .nav-shop span { margin-left: 14px; color: var(--pink); }
 .hero { position: relative; overflow: hidden; background: #17191a; }
-.hero-background { position: absolute; inset: 0; background: linear-gradient(90deg, #121414 0%, #17191aec 48%, #17191aa6 100%), url("image/burrowborn_world.png") center 48% / cover; opacity: .65; }
+.hero-background { position: absolute; inset: 0; background: linear-gradient(90deg, #121414 0%, #17191aec 48%, #17191aa6 100%), url("https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/burrowborn_world.png") center 48% / cover; opacity: .65; }
 .hero-inner { position: relative; max-width: 1450px; min-height: 660px; margin: auto; padding: 70px 8% 65px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 5%; }
 .hero-copy { position: relative; z-index: 1; }
 .eyebrow { margin: 0 0 25px; font-size: 10px; font-weight: 700; letter-spacing: .18em; line-height: 1.5; }
@@ -84,7 +84,7 @@ h2 { font-size: clamp(56px, 6vw, 88px); }
 .button-outline { border: 1px solid #858985; }
 .button-outline:hover { background: white; color: var(--ink); }
 .preview-art { position: relative; display: flex; justify-content: center; align-items: flex-start; padding: 55px 10% 0; background: #3a4b49; overflow: hidden; }
-.preview-art::before { content: ""; position: absolute; inset: 0; background: url("image/burrowborn_world.png") center / cover; opacity: .25; }
+.preview-art::before { content: ""; position: absolute; inset: 0; background: url("https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/burrowborn_world.png") center / cover; opacity: .25; }
 .preview-art img { position: relative; width: min(100%, 360px); box-shadow: 0 15px 45px #0008; transform: rotate(5deg); }
 .preview-stamp { position: absolute; right: 12%; top: 13%; width: 90px; height: 90px; display: grid; place-content: center; border-radius: 50%; background: var(--pink); text-align: center; font-family: var(--display); font-size: 16px; font-weight: 900; line-height: 1; transform: rotate(12deg); }
 .preview-stamp b { font-size: 21px; }
