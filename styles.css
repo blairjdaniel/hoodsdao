@@ -90,7 +90,7 @@ h2 { font-size: clamp(56px, 6vw, 88px); }
 .preview-stamp b { font-size: 21px; }
 .artist-made { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; padding: 95px 12%; background: #f7cb3d; color: var(--ink); }
 .artist-promise { position: relative; }
-.artist-mark { position: absolute; top: -44px; right: 5%; font-family: var(--display); font-size: 85px; line-height: 1; transform: rotate(8deg); }
+.artist-mark { position: absolute; top: -48px; right: 4%; width: 90px; height: 90px; object-fit: contain; transform: rotate(8deg); }
 .artist-promise .eyebrow { margin-bottom: 20px; }
 .artist-promise h2 { font-size: clamp(54px, 5.8vw, 84px); }
 .artist-promise h2 em { color: var(--pink); }
