@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light;
+  --ink: #111313;
+  --paper: #f0eee7;
+  --pink: #ff0055;
+  --muted: #a7aaa5;
+  --display: "Barlow Condensed", Impact, sans-serif;
+  --body: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink); color: #fff; font-family: var(--body); }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #ffca42; outline-offset: 5px; }
+img { display: block; max-width: 100%; }
+.announcement { min-height: 31px; padding: 8px 20px; background: var(--pink); color: #fff; text-align: center; font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.announcement span { padding: 0 12px; }
+.site-header { height: 83px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; background: #111313; border-bottom: 1px solid #ffffff1b; }
+.wordmark { display: flex; align-items: center; gap: 9px; font-family: var(--display); font-size: 25px; font-weight: 900; letter-spacing: -.03em; line-height: .8; }
+.wordmark > span:last-child > span, .footer-brand > span { color: var(--pink); }
+.wordmark-logo { width: 52px; height: 52px; object-fit: cover; }
+.wordmark small, .footer-brand small { display: block; margin-top: 6px; color: #a5a6a4; font-family: var(--body); font-size: 7px; letter-spacing: .18em; }
+nav { display: flex; align-items: center; gap: 37px; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+nav a:not(.nav-shop):hover, .text-link:hover, footer a:hover { color: var(--pink); }
+.nav-shop { padding: 13px 17px; border: 1px solid #777; }
+.nav-shop:hover { background: white; color: var(--ink); }
+.nav-shop span { margin-left: 14px; color: var(--pink); }
+.hero { position: relative; overflow: hidden; background: #17191a; }
+.hero-background { position: absolute; inset: 0; background: linear-gradient(90deg, #121414 0%, #17191aec 48%, #17191aa6 100%), url("https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/burrowborn_world.png") center 48% / cover; opacity: .65; }
+.hero-inner { position: relative; max-width: 1450px; min-height: 660px; margin: auto; padding: 70px 8% 65px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 5%; }
+.hero-copy { position: relative; z-index: 1; }
+.eyebrow { margin: 0 0 25px; font-size: 10px; font-weight: 700; letter-spacing: .18em; line-height: 1.5; }
+.dot { display: inline-block; width: 7px; height: 7px; margin-right: 9px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 12px var(--pink); }
+h1, h2 { margin: 0; font-family: var(--display); font-weight: 900; line-height: .88; letter-spacing: -.025em; }
+h1 { font-size: clamp(70px, 7.8vw, 122px); }
+h1 em, h2 em { color: var(--pink); font-style: normal; }
+.hero-description { max-width: 420px; margin: 29px 0 0; color: #c1c3c0; font-size: 15px; line-height: 1.8; }
+.hero-description strong { color: #fff; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; margin-top: 32px; }
+.button { display: inline-flex; min-height: 53px; padding: 0 21px; align-items: center; justify-content: space-between; gap: 42px; font-size: 10px; font-weight: 700; letter-spacing: .1em; transition: background .2s, color .2s; }
+.button span { font-size: 16px; }
+.button-pink { background: var(--pink); color: #fff; }
+.button-pink:hover { background: #fff; color: var(--ink); }
+.text-link { font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+.text-link span { margin-left: 10px; color: var(--pink); font-size: 15px; }
+.hero-meta { display: flex; gap: 25px; margin-top: 75px; color: #888d89; font-size: 8px; font-weight: 700; letter-spacing: .13em; }
+.hero-meta span + span { padding-left: 25px; border-left: 1px solid #555; }
+.hero-art { position: relative; justify-self: center; width: min(76%, 350px); }
+.hero-art::before { content: ""; position: absolute; inset: 8% -18%; border: 1px solid #ffffff30; transform: rotate(6deg); }
+.cover-frame { position: relative; padding: 7px; background: #e9e9df; box-shadow: 20px 25px 55px #0009; transform: rotate(3deg); }
+.cover-frame img { width: 100%; }
+.art-label { position: absolute; z-index: 2; background: var(--pink); color: white; font-family: var(--display); font-weight: 800; letter-spacing: .06em; }
+.art-label-top { top: 5%; left: -21%; padding: 12px 15px; font-size: 12px; transform: rotate(-4deg); }
+.art-label-top span { margin-left: 12px; }
+.art-label-bottom { right: -15%; bottom: 7%; padding: 10px 12px; font-size: 11px; transform: rotate(-4deg); }
+.art-label-bottom span { margin-right: 9px; font-size: 20px; }
+.vertical-note { position: absolute; right: -27%; top: 24%; writing-mode: vertical-rl; color: #aaa; font-size: 8px; font-weight: 700; letter-spacing: .2em; }
+.hero-bottom { position: relative; display: flex; justify-content: space-between; padding: 0 6% 23px; color: #aaa; font-size: 8px; font-weight: 700; letter-spacing: .15em; }
+.hero-bottom span span { padding-left: 8px; color: var(--pink); }
+.ticker { overflow: hidden; padding: 15px 0; background: var(--pink); color: #fff; font-family: var(--display); font-size: 18px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }
+.ticker div { width: max-content; }
+.ticker span { padding: 0 33px; color: #222; }
+.section-wrap { max-width: 1450px; margin: auto; padding: 110px 8%; }
+.story { display: grid; grid-template-columns: 1.1fr .8fr; gap: 12%; background: var(--paper); color: var(--ink); }
+body:has(.story) { background: var(--paper); }
+.pink { color: #d90049; }
+h2 { font-size: clamp(56px, 6vw, 88px); }
+.story-copy { padding-top: 25px; }
+.story-copy p:not(.lead), .preview-copy > p:not(.eyebrow), .shop-copy > p:not(.eyebrow):not(.shop-note) { max-width: 420px; color: #646763; font-size: 15px; line-height: 1.8; }
+.lead { font-size: 22px; font-weight: 700; line-height: 1.35; }
+.dark-link { display: inline-block; margin-top: 20px; padding-bottom: 9px; border-bottom: 1px solid var(--ink); }
+.ownership { display: flex; align-items: center; min-height: 440px; background: var(--pink); color: #fff; overflow: hidden; }
+.ownership-copy { width: 100%; max-width: 1450px; margin: auto; padding: 80px 16%; }
+.ownership-copy .eyebrow { color: #fff; }
+.ownership-copy h2 { font-size: clamp(48px, 5vw, 78px); }
+.ownership-copy h2 em { color: var(--ink); }
+.ownership-copy > p:not(.eyebrow) { max-width: 480px; margin: 26px 0 30px; font-size: 15px; line-height: 1.8; }
+.ownership-copy .button-pink { border: 1px solid #fff; }
+.ownership-copy .button-pink:hover { background: var(--ink); color: #fff; }
+.preview { display: grid; grid-template-columns: 1fr 1fr; min-height: 570px; background: #1b1e1e; overflow: hidden; }
+.preview-copy { align-self: center; padding: 80px 12% 80px 16%; }
+.preview-copy > p:not(.eyebrow) { margin: 25px 0 30px; color: #b6b9b5; }
+.button-outline { border: 1px solid #858985; }
+.button-outline:hover { background: white; color: var(--ink); }
+.preview-art { position: relative; display: flex; justify-content: center; align-items: flex-start; padding: 55px 10% 0; background: #3a4b49; overflow: hidden; }
+.preview-art::before { content: ""; position: absolute; inset: 0; background: url("https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/burrowborn_world.png") center / cover; opacity: .25; }
+.preview-art img { position: relative; width: min(100%, 360px); box-shadow: 0 15px 45px #0008; transform: rotate(5deg); }
+.preview-stamp { position: absolute; right: 12%; top: 13%; width: 90px; height: 90px; display: grid; place-content: center; border-radius: 50%; background: var(--pink); text-align: center; font-family: var(--display); font-size: 16px; font-weight: 900; line-height: 1; transform: rotate(12deg); }
+.preview-stamp b { font-size: 21px; }
+.artist-made { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; padding: 95px 12%; background: #f7cb3d; color: var(--ink); }
+.artist-promise { position: relative; }
+.artist-mark { position: absolute; top: -48px; right: 4%; width: 90px; height: 90px; object-fit: contain; transform: rotate(8deg); }
+.artist-promise .eyebrow { margin-bottom: 20px; }
+.artist-promise h2 { font-size: clamp(54px, 5.8vw, 84px); }
+.artist-promise h2 em { color: var(--pink); }
+.artist-copy { align-self: end; }
+.artist-declaration { margin: 0 0 14px; font-family: var(--display); font-size: 29px; font-weight: 900; letter-spacing: .02em; }
+.artist-copy > p:not(.artist-declaration) { max-width: 490px; margin: 0; font-size: 15px; line-height: 1.8; }
+.artist-links { display: grid; gap: 0; margin-top: 28px; border-top: 1px solid #11131366; }
+.artist-links a { display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid #11131366; font-size: 9px; font-weight: 800; letter-spacing: .1em; }
+.artist-links a:hover { color: var(--pink); }
+.artist-links span { font-size: 15px; }
+.shop-section { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 10%; max-width: 1450px; margin: auto; padding: 110px 12%; background: var(--paper); color: var(--ink); overflow: hidden; }
+.shop-image { position: relative; display: flex; justify-content: center; padding: 35px; background: #d9dbd2; }
+.shop-image img { position: relative; width: min(100%, 280px); box-shadow: 15px 18px 30px #0005; transform: rotate(-4deg); }
+.shop-copy { position: relative; z-index: 1; }
+.shop-copy > p:not(.eyebrow):not(.shop-note) { margin: 25px 0 30px; }
+.shop-note { margin-top: 18px; color: #777a76; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+.shop-index { position: absolute; right: -12px; bottom: -64px; color: #e4e3db; font-family: var(--display); font-size: 260px; font-weight: 900; line-height: 1; }
+footer { padding: 55px 6% 25px; background: #111313; }
+.footer-top, .footer-bottom { display: flex; justify-content: space-between; align-items: end; gap: 20px; }
+.footer-brand { font-family: var(--display); font-size: 42px; font-weight: 900; line-height: .8; }
+.footer-brand small { font-size: 8px; }
+.back-top { font-size: 9px; font-weight: 700; letter-spacing: .1em; }
+.footer-bottom { margin-top: 55px; padding-top: 20px; border-top: 1px solid #ffffff24; color: #929591; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+@media (max-width: 760px) {
+  .site-header { height: 70px; padding: 0 5%; }
+  nav { gap: 15px; }
+  nav a:not(.nav-shop) { display: none; }
+  .nav-shop { padding: 11px; font-size: 9px; }
+  .hero-inner { min-height: 0; padding: 70px 6% 60px; grid-template-columns: 1fr; gap: 70px; }
+  h1 { font-size: clamp(65px, 13vw, 100px); }
+  .hero-meta { margin-top: 45px; }
+  .hero-art { width: min(65%, 300px); }
+  .hero-bottom span:last-child { display: none; }
+  .story, .preview, .artist-made, .shop-section { grid-template-columns: 1fr; }
+  .section-wrap { padding: 80px 6%; }
+  .story { gap: 15px; }
+  .story-copy { padding-top: 0; }
+  .ownership-copy { padding: 75px 6%; }
+  .preview-copy { padding: 80px 6%; }
+  .preview-art { min-height: 400px; padding-top: 45px; }
+  .preview-art img { width: min(75%, 320px); }
+  .artist-made { gap: 45px; padding: 80px 6%; }
+  .artist-mark { top: -46px; right: 0; }
+  .shop-section { gap: 45px; padding: 80px 6%; }
+  .shop-image { padding: 30px; }
+  .shop-image img { width: min(65%, 260px); }
+  .shop-index { font-size: 180px; bottom: -45px; }
+  .footer-bottom { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}

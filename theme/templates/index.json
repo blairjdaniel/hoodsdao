@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "burrowborn": {
+      "type": "burrowborn"
+    }
+  },
+  "order": [
+    "burrowborn"
+  ]
+}

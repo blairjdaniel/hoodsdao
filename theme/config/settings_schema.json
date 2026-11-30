@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Burrowborn storefront",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Burrowborn storefront by Hoods DAO"
+      },
+      {
+        "type": "paragraph",
+        "content": "The homepage content is managed in the Burrowborn section."
+      }
+    ]
+  }
+]
