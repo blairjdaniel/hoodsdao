@@ -1,0 +1,36 @@
+<section class="simple-product">
+  <a class="simple-back" href="{{ routes.root_url }}">← BACK TO BURROWBORN</a>
+  <div class="simple-product-grid">
+    <div class="simple-product-media">
+      {{ product.featured_image | image_url: width: 1600 | image_tag: alt: product.featured_image.alt, loading: 'eager' }}
+    </div>
+    <div class="simple-product-copy">
+      <p class="eyebrow pink">{{ product.vendor | escape }}</p>
+      <h1>{{ product.title | escape }}</h1>
+      <p class="simple-price">{{ product.selected_or_first_available_variant.price | money }}</p>
+      <div class="simple-description">{{ product.description }}</div>
+      {% form 'product', product %}
+        <select name="id" aria-label="Product option">
+          {% for variant in product.variants %}
+            <option value="{{ variant.id }}" {% unless variant.available %}disabled{% endunless %}>
+              {{ variant.title }}{% unless variant.available %} — Sold out{% endunless %}
+            </option>
+          {% endfor %}
+        </select>
+        <button class="button button-pink" type="submit" name="add" {% unless product.available %}disabled{% endunless %}>
+          {% if product.available %}ADD TO CART{% else %}SOLD OUT{% endif %}
+          <span aria-hidden="true">↗</span>
+        </button>
+        {{ form | payment_button }}
+      {% endform %}
+      <a class="simple-secondary" href="{{ routes.all_products_collection_url }}">VIEW ALL PRODUCTS ↗</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product",
+  "settings": []
+}
+{% endschema %}

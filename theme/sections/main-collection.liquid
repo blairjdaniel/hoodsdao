@@ -1,0 +1,21 @@
+<section class="simple-collection">
+  <a class="simple-back" href="{{ routes.root_url }}">← BACK TO BURROWBORN</a>
+  <p class="eyebrow pink">SHOP HOODS DAO</p>
+  <h1>{{ collection.title | escape }}</h1>
+  <div class="simple-products">
+    {% for product in collection.products %}
+      <a class="simple-card" href="{{ product.url }}">
+        {{ product.featured_image | image_url: width: 800 | image_tag: alt: product.featured_image.alt, loading: 'lazy' }}
+        <h2>{{ product.title | escape }}</h2>
+        <span>{{ product.price | money }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collection",
+  "settings": []
+}
+{% endschema %}
