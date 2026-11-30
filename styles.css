@@ -101,6 +101,11 @@ h2 { font-size: clamp(56px, 6vw, 88px); }
 .preview-art img { position: relative; width: min(100%, 360px); box-shadow: 0 15px 45px #0008; transform: rotate(5deg); }
 .preview-stamp { position: absolute; right: 12%; top: 13%; width: 90px; height: 90px; display: grid; place-content: center; border-radius: 50%; background: var(--pink); text-align: center; font-family: var(--display); font-size: 16px; font-weight: 900; line-height: 1; transform: rotate(12deg); }
 .preview-stamp b { font-size: 21px; }
+.preview-copy button { color: #fff; font-family: var(--body); cursor: pointer; background: transparent; }
+.video-dialog { width: min(940px, calc(100vw - 32px)); max-width: none; padding: 0; border: 1px solid #ffffff44; background: #000; color: #fff; }
+.video-dialog::backdrop { background: #000d; backdrop-filter: blur(6px); }
+.video-dialog video { display: block; width: 100%; max-height: 80vh; background: #000; }
+.video-close { position: absolute; z-index: 2; top: 12px; right: 12px; padding: 10px 12px; border: 1px solid #ffffff66; background: #111313dd; color: #fff; font: 700 9px var(--body); letter-spacing: .1em; cursor: pointer; }
 .artist-made { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; padding: 95px 12%; background: #f7cb3d; color: var(--ink); }
 .artist-promise { position: relative; }
 .artist-mark { position: absolute; top: -48px; right: 4%; width: 90px; height: 90px; object-fit: contain; transform: rotate(8deg); }

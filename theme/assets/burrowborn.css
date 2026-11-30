@@ -101,6 +101,11 @@ h2 { font-size: clamp(56px, 6vw, 88px); }
 .preview-art img { position: relative; width: min(100%, 360px); box-shadow: 0 15px 45px #0008; transform: rotate(5deg); }
 .preview-stamp { position: absolute; right: 12%; top: 13%; width: 90px; height: 90px; display: grid; place-content: center; border-radius: 50%; background: var(--pink); text-align: center; font-family: var(--display); font-size: 16px; font-weight: 900; line-height: 1; transform: rotate(12deg); }
 .preview-stamp b { font-size: 21px; }
+.preview-copy button { color: #fff; font-family: var(--body); cursor: pointer; background: transparent; }
+.video-dialog { width: min(940px, calc(100vw - 32px)); max-width: none; padding: 0; border: 1px solid #ffffff44; background: #000; color: #fff; }
+.video-dialog::backdrop { background: #000d; backdrop-filter: blur(6px); }
+.video-dialog video { display: block; width: 100%; max-height: 80vh; background: #000; }
+.video-close { position: absolute; z-index: 2; top: 12px; right: 12px; padding: 10px 12px; border: 1px solid #ffffff66; background: #111313dd; color: #fff; font: 700 9px var(--body); letter-spacing: .1em; cursor: pointer; }
 .artist-made { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; padding: 95px 12%; background: #f7cb3d; color: var(--ink); }
 .artist-promise { position: relative; }
 .artist-mark { position: absolute; top: -48px; right: 4%; width: 90px; height: 90px; object-fit: contain; transform: rotate(8deg); }
@@ -160,33 +165,4 @@ footer { padding: 55px 6% 25px; background: #111313; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button { transition: none; }
-}
-
-.simple-product, .simple-collection, .simple-cart { min-height: 100vh; padding: 32px max(6vw, 24px) 70px; background: var(--paper); color: var(--ink); }
-.simple-back { display: inline-block; margin-bottom: 32px; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
-.simple-product-grid { display: grid; grid-template-columns: minmax(280px, 430px) minmax(360px, 1fr); align-items: center; gap: clamp(40px, 7vw, 110px); max-width: 1080px; margin: auto; }
-.simple-product-media { display: flex; justify-content: center; width: 100%; padding: 28px; background: #d9dbd2; }
-.simple-product-media img { width: auto; max-width: 100%; max-height: 520px; object-fit: contain; box-shadow: 12px 16px 28px #0003; }
-.simple-product-copy h1, .simple-collection h1, .simple-cart h1 { margin-bottom: 22px; font-size: clamp(62px, 7vw, 100px); }
-.simple-price { font-size: 22px; font-weight: 700; }
-.simple-description { max-width: 520px; margin: 25px 0; color: #60635f; line-height: 1.7; }
-.simple-product select { width: 100%; max-width: 430px; margin-bottom: 15px; padding: 15px; border: 1px solid #b8bab4; background: transparent; color: var(--ink); }
-.simple-product .button { border: 0; cursor: pointer; }
-.simple-product .shopify-payment-button { max-width: 430px; margin-top: 12px; }
-.simple-secondary { display: inline-block; margin-top: 28px; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
-.simple-products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 1200px; margin: 45px auto 0; }
-.simple-card img { width: 100%; aspect-ratio: .68; object-fit: cover; background: #ddd; }
-.simple-card h2 { margin: 18px 0 8px; font-size: 32px; }
-.simple-cart-item { display: grid; grid-template-columns: 140px 1fr; gap: 25px; max-width: 700px; padding: 25px 0; border-top: 1px solid #b8bab4; }
-.simple-cart-item img { width: 140px; }
-.simple-cart-item input { width: 70px; margin-left: 8px; padding: 8px; }
-.simple-cart-total { max-width: 700px; display: flex; justify-content: space-between; margin: 35px 0; padding-top: 20px; border-top: 2px solid var(--ink); font-size: 20px; }
-.simple-cart .button-outline { margin-right: 12px; color: var(--ink); border-color: var(--ink); cursor: pointer; }
-.simple-cart .button-pink { border: 0; cursor: pointer; }
-@media (max-width: 760px) {
-  .simple-product-grid, .simple-products { grid-template-columns: 1fr; }
-  .simple-product-grid { gap: 32px; }
-  .simple-product-media { max-width: 360px; margin: auto; padding: 24px; }
-  .simple-product-media img { max-height: 430px; }
-  .simple-product-copy { padding-top: 0; }
 }

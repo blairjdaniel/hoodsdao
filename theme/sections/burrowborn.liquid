@@ -90,7 +90,7 @@
           <p class="eyebrow pink">02 / BETWEEN THE PANELS</p>
           <h2>TAKE A LOOK<br><em>INSIDE.</em></h2>
           <p>Big worlds start on the page. Get a glimpse of the art and storytelling behind Burrowborn.</p>
-          <a class="button button-outline" href="https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/videos/background.mov" target="_blank" rel="noopener">WATCH THE COMIC PREVIEW <span aria-hidden="true">↗</span></a>
+          <button class="button button-outline" type="button" data-video-open>WATCH THE COMIC PREVIEW <span aria-hidden="true">▶</span></button>
         </div>
         <div class="preview-art">
           <img src="https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/2_fin.png" alt="A page from Burrowborn showing a scientist in his laboratory" loading="lazy">
@@ -114,6 +114,14 @@
           </div>
         </div>
       </section>
+
+      <dialog class="video-dialog" data-video-dialog aria-label="Burrowborn comic preview">
+        <button class="video-close" type="button" data-video-close aria-label="Close video">CLOSE ✕</button>
+        <video controls preload="none" playsinline>
+          <source src="{{ 'background.mp4' | asset_url }}" type="video/mp4">
+          Your browser cannot play this video.
+        </video>
+      </dialog>
 
       <section class="shop-section" id="shop">
         <div class="shop-image"><img src="https://pub-2569441169cd4ff1a27ce36859e61dd2.r2.dev/images/bb_cover_final.jpeg" alt="Burrowborn issue one cover" loading="lazy"></div>
